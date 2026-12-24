@@ -27,6 +27,7 @@ Verdict classes: `unauthenticated-surface` (exposed) / `authenticated-ok` / `err
 
 - Read-only probes only; audit endpoints you own or are authorized to test.
 - The verdict is evidence-grade (timestamps + reproduction command), not a certification.
+- Self-serve **Founding audit engagement** ($2,500 one-time, Verified Agent Audit with evidence dossier): instant Payoneer cashier → https://correctover.com/checkout
 - Deeper fail-closed review with signed evidence dossiers: wangguigui@correctover.com
 
 
